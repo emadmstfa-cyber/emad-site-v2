@@ -1,10 +1,11 @@
+import { certifications } from "@/lib/certifications";
 import type { Client } from "@/lib/clients";
 
 export type Lang = "en" | "ar";
 export type Dir = "ltr" | "rtl";
 
 export type ExperienceItem = { role: string; org: string; period: string; detail: string };
-export type CertItem = { title: string; issuer: string };
+export type CertItem = { title: string; issuer: string; year: number };
 export type StatItem = { value: number | null; suffix?: string; label: string; sublabel: string };
 export type AreaItem = { id: string; title: string; items: string[] };
 
@@ -61,7 +62,7 @@ export const dicts: Record<Lang, Dict> = {
     brandTagline: "Digital Growth · AI Automation",
     hero: {
       chip: "Digital Growth · AI Automation · MarTech",
-      subtitle: "Growth, automation and decision systems.",
+      subtitle: "Managing Director – Marketing, WE Marketing",
       lead: "I help organisations turn marketing, data and AI into growth, automation and decision systems that measurably move the business.",
       focus: "Focus",
       rotating: ["Digital Growth", "AI Automation", "MarTech & CRM", "Strategic Monitoring", "Early Warning", "Decision Support"],
@@ -71,7 +72,7 @@ export const dicts: Record<Lang, Dict> = {
       companyLabel: "Company",
       founderLabel: "Founder",
       focusLabel: "Focus",
-      roleValue: "Managing Director — WE Marketing",
+      roleValue: "Managing Director – Marketing, WE Marketing",
       companyValue: "WE Marketing",
       founderValue: "MarketPilot",
       focusValue: "Growth · AI · Data",
@@ -80,7 +81,7 @@ export const dicts: Record<Lang, Dict> = {
       { value: 12, suffix: "+", label: "Years Experience", sublabel: "Digital, growth and technology" },
       { value: 80, suffix: "+", label: "Campaigns", sublabel: "Across paid media and growth" },
       { value: 10, suffix: "+", label: "Sectors", sublabel: "Diversified industry exposure" },
-      { value: null, label: "Managing Director", sublabel: "WE Marketing" },
+      { value: null, label: "Managing Director", sublabel: "Marketing · WE Marketing" },
       { value: null, label: "Founder", sublabel: "MarketPilot" },
     ],
     expertise: {
@@ -129,20 +130,15 @@ export const dicts: Record<Lang, Dict> = {
     },
     about: {
       eyebrow: "About",
-      title: "Twelve years turning marketing, data and AI into systems.",
+      title: "12+ years turning marketing, data and AI into systems.",
       lead: "From performance marketing to growth systems, automation, MarTech and decision support, building the operating layer behind measurable outcomes.",
       clientsLabel: "Selected clients",
       experience: [
-        { role: "Managing Director", org: "WE Marketing", period: "Current", detail: "Leading growth, performance and digital transformation engagements across sectors in KSA and the region." },
+        { role: "Managing Director – Marketing, WE Marketing", org: "WE Marketing", period: "Current", detail: "Leading growth, performance and digital transformation engagements across sectors in KSA and the region." },
         { role: "Founder", org: "MarketPilot", period: "Building", detail: "AI-powered monitoring, analysis, early warning and decision support platform." },
         { role: "Digital Marketing, Growth & Technology", org: "12+ years", period: "2013 — Present", detail: "From performance marketing to growth systems, automation, MarTech and decision support." },
       ],
-      certifications: [
-        { title: "Corporate Strategy", issuer: "University of London" },
-        { title: "Marketing in the 21st Century", issuer: "The Open University" },
-        { title: "Social Media Strategy for Small Businesses", issuer: "Alison" },
-        { title: "Diploma in Social Media Marketing", issuer: "Alison" },
-      ],
+      certifications,
     },
     contact: {
       eyebrow: "Contact",
@@ -166,10 +162,10 @@ export const dicts: Record<Lang, Dict> = {
       message: "Hello Emad, I visited emadmstfa.com and would like to discuss a potential project.",
     },
     meta: {
-      title: "Emad Moustafa — Digital Growth × AI Automation × MarTech",
-      description: "Digital Growth Consultant × AI Automation Specialist × Technology Founder × Marketing Executive. I build growth, automation and monitoring systems that turn marketing, data and AI into measurable business outcomes.",
+      title: "Emad Abdullah Almustafa — Managing Director – Marketing, WE Marketing",
+      description: "Emad Abdullah Almustafa — Managing Director – Marketing, WE Marketing. Founder, MarketPilot. 12+ years (2013 – present). Digital Growth Consultant × AI Automation Specialist × Technology Founder × Marketing Executive. I build growth, automation and monitoring systems that turn marketing, data and AI into measurable business outcomes.",
       ogLocale: "en_US",
-      jobTitle: "Digital Growth Consultant · AI Automation Specialist · Technology Founder",
+      jobTitle: "Managing Director – Marketing, WE Marketing",
     },
   },
 
@@ -182,7 +178,7 @@ export const dicts: Record<Lang, Dict> = {
     brandTagline: "النمو الرقمي · أتمتة الذكاء الاصطناعي",
     hero: {
       chip: "النمو الرقمي · أتمتة الذكاء الاصطناعي · تقنيات التسويق",
-      subtitle: "أنظمة النمو والأتمتة ودعم القرار.",
+      subtitle: "مدير عام – التسويق، WE Marketing",
       lead: "أساعد المؤسسات على تحويل التسويق والبيانات والذكاء الاصطناعي إلى أنظمة نمو وأتمتة ودعم قرار تصنع فرقًا قابلًا للقياس.",
       focus: "التخصص",
       rotating: ["النمو الرقمي", "الأتمتة بالذكاء الاصطناعي", "تقنيات التسويق وCRM", "الرصد الاستراتيجي", "الإنذار المبكر", "دعم القرار"],
@@ -192,8 +188,8 @@ export const dicts: Record<Lang, Dict> = {
       companyLabel: "الشركة",
       founderLabel: "المؤسِّس",
       focusLabel: "التخصص",
-      roleValue: "المدير العام — وي ماركتينج",
-      companyValue: "وي ماركتينج",
+      roleValue: "مدير عام – التسويق، WE Marketing",
+      companyValue: "WE Marketing",
       founderValue: "MarketPilot",
       focusValue: "النمو · الذكاء الاصطناعي · البيانات",
     },
@@ -201,7 +197,7 @@ export const dicts: Record<Lang, Dict> = {
       { value: 12, suffix: "+", label: "سنة خبرة", sublabel: "رقمي ونمو وتقنية" },
       { value: 80, suffix: "+", label: "حملة", sublabel: "عبر الإعلانات المدفوعة والنمو" },
       { value: 10, suffix: "+", label: "قطاعًا", sublabel: "تنوّع في القطاعات" },
-      { value: null, label: "المدير العام", sublabel: "وي ماركتينج" },
+      { value: null, label: "مدير عام", sublabel: "التسويق · WE Marketing" },
       { value: null, label: "المؤسِّس", sublabel: "MarketPilot" },
     ],
     expertise: {
@@ -250,20 +246,15 @@ export const dicts: Record<Lang, Dict> = {
     },
     about: {
       eyebrow: "نبذة",
-      title: "اثنا عشر عامًا في تحويل التسويق والبيانات والذكاء الاصطناعي إلى أنظمة.",
+      title: "أكثر من 12 عامًا في تحويل التسويق والبيانات والذكاء الاصطناعي إلى أنظمة.",
       lead: "من التسويق بالأداء إلى أنظمة النمو والأتمتة وتقنيات التسويق وأنظمة دعم القرار — أبني الطبقة التشغيلية خلف النتائج القابلة للقياس.",
       clientsLabel: "عملاء مختارون",
       experience: [
-        { role: "المدير العام", org: "وي ماركتينج", period: "حاليًا", detail: "قيادة مشاريع النمو والأداء والتحول الرقمي عبر قطاعات متعددة في السعودية والمنطقة." },
+        { role: "مدير عام – التسويق، WE Marketing", org: "WE Marketing", period: "حاليًا", detail: "قيادة مشاريع النمو والأداء والتحول الرقمي عبر قطاعات متعددة في السعودية والمنطقة." },
         { role: "المؤسِّس", org: "MarketPilot", period: "قيد البناء", detail: "منصة مدعومة بالذكاء الاصطناعي للرصد والتحليل والإنذار المبكر ودعم القرار." },
         { role: "التسويق الرقمي والنمو والتقنية", org: "أكثر من 12 عامًا", period: "2013 — الآن", detail: "من التسويق بالأداء إلى أنظمة النمو والأتمتة وتقنيات التسويق ودعم القرار." },
       ],
-      certifications: [
-        { title: "الاستراتيجية المؤسسية", issuer: "University of London" },
-        { title: "التسويق في القرن الحادي والعشرين", issuer: "The Open University" },
-        { title: "استراتيجية التواصل للشركات الصغيرة", issuer: "Alison" },
-        { title: "دبلوم التسويق عبر وسائل التواصل", issuer: "Alison" },
-      ],
+      certifications,
     },
     contact: {
       eyebrow: "تواصل",
@@ -287,10 +278,10 @@ export const dicts: Record<Lang, Dict> = {
       message: "مرحبًا عماد، زرت موقع emadmstfa.com وأرغب في مناقشة مشروع محتمل معك.",
     },
     meta: {
-      title: "عماد مصطفى — النمو الرقمي × أتمتة الذكاء الاصطناعي × تقنيات التسويق",
-      description: "مستشار نمو رقمي × متخصص أتمتة بالذكاء الاصطناعي × مؤسِّس تقني × تنفيذي تسويقي. أبني أنظمة النمو والأتمتة والرصد التي تحوّل التسويق والبيانات والذكاء الاصطناعي إلى نتائج أعمال قابلة للقياس.",
+      title: "عماد عبدالله المصطفى — مدير عام – التسويق، WE Marketing",
+      description: "عماد عبدالله المصطفى — مدير عام – التسويق، WE Marketing. مؤسس MarketPilot. خبرة أكثر من 12 عامًا (2013 – الآن). مستشار نمو رقمي × متخصص أتمتة بالذكاء الاصطناعي × مؤسِّس تقني × تنفيذي تسويقي. أبني أنظمة النمو والأتمتة والرصد التي تحوّل التسويق والبيانات والذكاء الاصطناعي إلى نتائج أعمال قابلة للقياس.",
       ogLocale: "ar_AR",
-      jobTitle: "المدير العام — وي ماركتينج · مؤسِّس MarketPilot",
+      jobTitle: "مدير عام – التسويق، WE Marketing",
     },
   },
 };

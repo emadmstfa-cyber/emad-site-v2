@@ -53,9 +53,9 @@ export async function renderOgImage() {
             </div>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ fontSize: 62, fontWeight: 700, lineHeight: 1.05 }}>{siteConfig.name}</div>
+            <div style={{ fontSize: 48, fontWeight: 700, lineHeight: 1.05 }}>{siteConfig.name}</div>
             <div style={{ marginTop: 16, fontSize: 28, color: "#eebb58" }}>
-              Digital Growth · AI Automation · MarTech
+              Managing Director – Marketing, WE Marketing
             </div>
             <div style={{ marginTop: 22, fontSize: 24, color: "#a89f92" }}>
               Digital Growth Consultant · AI Automation Specialist

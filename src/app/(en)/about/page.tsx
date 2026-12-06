@@ -15,7 +15,7 @@ export default function Page() {
     inLanguage: "en",
     mainEntity: {
       ...personRef,
-      jobTitle: "Managing Director, WE Marketing",
+      jobTitle: "Managing Director – Marketing, WE Marketing",
       worksFor: { "@type": "Organization", name: "WE Marketing", url: AGENCY_URL },
       description: copy.answer,
     },

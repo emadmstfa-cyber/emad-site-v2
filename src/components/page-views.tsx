@@ -100,7 +100,7 @@ export function PageShell({ lang, switchPath, children }: { lang: Lang; switchPa
             {nav.map((l) => (
               <Link key={l.href} href={l.href} className="transition-colors hover:text-gold">{l.label}</Link>
             ))}
-            <a href={AGENCY_URL} target="_blank" rel="noopener" className="transition-colors hover:text-gold">wemarketing.media</a>
+            <a href={AGENCY_URL} target="_blank" rel="noopener" className="transition-colors hover:text-gold">WE Marketing</a>
           </div>
         </div>
       </footer>

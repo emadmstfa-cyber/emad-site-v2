@@ -19,10 +19,6 @@ export function Hero({ dict, name, legalName, handle, socials }: {
     <section id="top" className="bg-grid relative overflow-hidden border-b border-cream/5">
       <div className="shell grid gap-14 py-16 md:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:py-28">
         <div>
-          <Reveal>
-            <span className="chip"><span className="dot" /> {dict.hero.chip}</span>
-          </Reveal>
-
           <Reveal delay={0.05}>
             <h1 className="mt-6 text-5xl font-semibold leading-[1.02] tracking-tight text-cream sm:text-6xl md:text-7xl">
               {name}
@@ -33,6 +29,10 @@ export function Hero({ dict, name, legalName, handle, socials }: {
             <p className="text-gradient mt-4 text-2xl font-medium leading-snug sm:text-3xl md:text-4xl">
               {dict.hero.subtitle}
             </p>
+          </Reveal>
+
+          <Reveal delay={0.12}>
+            <p className="mt-4 text-sm text-muted">{dict.hero.chip}</p>
           </Reveal>
 
           <Reveal delay={0.15}>

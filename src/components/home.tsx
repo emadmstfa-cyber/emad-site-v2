@@ -20,7 +20,7 @@ export function HomePage({ lang }: { lang: Lang }) {
   const dict = getDict(lang);
   const localized = pickClients(allClients, lang);
   const moreWork = localized.filter((c) => !caseStudiesDetailed.some((f) => f.slug === c.slug));
-  const name = lang === "ar" ? "عماد مصطفى" : siteConfig.name;
+  const name = lang === "ar" ? "عماد عبدالله المصطفى" : siteConfig.name;
   const legalName = lang === "ar" ? "عماد عبدالله المصطفى" : siteConfig.legalName;
 
   return (

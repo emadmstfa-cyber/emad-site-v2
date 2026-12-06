@@ -206,7 +206,7 @@ export function About({ dict, clients }: { dict: Dict; clients: Client[] }) {
             <div className="mt-8 flex flex-wrap gap-2">
               {dict.about.certifications.map((item) => (
                 <span key={item.title} className="rounded-full border border-cream/10 bg-cream/5 px-3 py-1.5 text-xs text-cream/85">
-                  {item.title} · <span className="text-muted/75">{item.issuer}</span>
+                  {item.title} · <span className="text-muted/75">{item.issuer} — {item.year}</span>
                 </span>
               ))}
             </div>

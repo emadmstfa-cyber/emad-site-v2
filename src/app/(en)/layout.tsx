@@ -59,7 +59,7 @@ export default function EnLayout({ children }: { children: ReactNode }) {
     alternateName: siteConfig.name,
     url: siteConfig.url,
     sameAs: Object.values(siteConfig.social).filter(Boolean),
-    jobTitle: "Managing Director, WE Marketing",
+    jobTitle: "Managing Director – Marketing, WE Marketing",
     worksFor: { "@type": "Organization", name: "WE Marketing", url: "https://www.wemarketing.media" },
     knowsAbout: ["Growth systems", "Marketing automation", "MarTech", "Lead generation", "CRM integration"],
     description: siteConfig.description,

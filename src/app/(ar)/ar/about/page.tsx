@@ -15,7 +15,8 @@ export default function Page() {
     inLanguage: "ar",
     mainEntity: {
       ...personRef,
-      jobTitle: "Managing Director, WE Marketing",
+      name: "عماد عبدالله المصطفى",
+      jobTitle: "مدير عام – التسويق، WE Marketing",
       worksFor: { "@type": "Organization", name: "WE Marketing", url: AGENCY_URL },
       description: copy.answer,
     },

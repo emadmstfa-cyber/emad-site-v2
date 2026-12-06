@@ -1,6 +1,6 @@
 import { ogContentType, ogSize, renderOgImage } from "@/lib/og";
 
-export const alt = "Emad Moustafa — Digital Growth × AI Automation × MarTech";
+export const alt = "Emad Abdullah Almustafa — Managing Director – Marketing, WE Marketing";
 export const size = ogSize;
 export const contentType = ogContentType;
 

@@ -1,12 +1,12 @@
 export const siteConfig = {
-  name: "Emad Moustafa",
+  name: "Emad Abdullah Almustafa",
   legalName: "Emad Abdullah Almustafa",
   handle: "@emadmstfa",
   domain: "https://emadmstfa.com",
   url: "https://emadmstfa.com",
-  title: "Emad Moustafa — Digital Growth × AI Automation × MarTech",
+  title: "Emad Abdullah Almustafa — Managing Director – Marketing, WE Marketing",
   description:
-    "Digital Growth Consultant × AI Automation Specialist × Technology Founder × Marketing Executive. I build growth, automation and monitoring systems that turn marketing, data and AI into measurable business outcomes.",
+    "Emad Abdullah Almustafa — Managing Director – Marketing, WE Marketing. Founder, MarketPilot. 12+ years (2013 – present). Digital Growth Consultant × AI Automation Specialist × Technology Founder × Marketing Executive. I build growth, automation and monitoring systems that turn marketing, data and AI into measurable business outcomes.",
   locale: "en",
   ogImage: "/og-image.jpg",
   social: {

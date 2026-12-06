@@ -20,17 +20,18 @@ const ar = dicts.ar;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: { default: ar.meta.title, template: "%s — " + "عماد مصطفى" },
+  title: { default: ar.meta.title, template: "%s — " + "عماد عبدالله المصطفى" },
   description: ar.meta.description,
-  applicationName: "عماد مصطفى",
+  applicationName: "عماد عبدالله المصطفى",
   authors: [{ name: "عماد عبدالله المصطفى", url: siteConfig.url }],
   creator: "عماد عبدالله المصطفى",
+  publisher: "عماد عبدالله المصطفى",
   alternates: { canonical: "/ar", languages: { "en-US": "/", ar: "/ar" } },
   openGraph: {
     type: "website",
     locale: "ar_AR",
     url: siteConfig.url + "/ar",
-    siteName: "عماد مصطفى",
+    siteName: "عماد عبدالله المصطفى",
     title: ar.meta.title,
     description: ar.meta.description,
   },
@@ -52,7 +53,7 @@ export default function ArLayout({ children }: { children: ReactNode }) {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "عماد عبدالله المصطفى",
-    alternateName: "عماد مصطفى",
+    alternateName: "عماد عبدالله المصطفى",
     url: siteConfig.url,
     sameAs: Object.values(siteConfig.social).filter(Boolean),
     jobTitle: ar.meta.jobTitle,
@@ -63,7 +64,7 @@ export default function ArLayout({ children }: { children: ReactNode }) {
   const websiteJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "عماد مصطفى",
+    name: "عماد عبدالله المصطفى",
     url: siteConfig.url + "/ar",
     inLanguage: "ar",
   };

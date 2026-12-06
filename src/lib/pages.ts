@@ -39,16 +39,16 @@ export const AGENCY_URL = "https://www.wemarketing.media";
 export const aboutPage: Record<"en" | "ar", PageCopy> = {
   en: {
     eyebrow: "About",
-    title: "About Emad Moustafa — growth, automation and MarTech systems",
+    title: "About Emad Abdullah Almustafa — growth, automation and MarTech systems",
     description:
-      "Emad Moustafa is Managing Director of WE Marketing and founder of MarketPilot. He designs growth, automation and MarTech systems for companies in Saudi Arabia and the UAE.",
+      "Emad Abdullah Almustafa is Managing Director – Marketing, WE Marketing and founder of MarketPilot. He designs growth, automation and MarTech systems for companies in Saudi Arabia and the UAE.",
     answer:
-      "Emad Moustafa is Managing Director of WE Marketing and founder of MarketPilot. He designs growth, automation and MarTech systems that connect advertising to measurable business results for companies in Saudi Arabia and the UAE.",
+      "Emad Abdullah Almustafa is Managing Director – Marketing, WE Marketing and founder of MarketPilot. He designs growth, automation and MarTech systems that connect advertising to measurable business results for companies in Saudi Arabia and the UAE.",
     blocks: [
       {
         h: "What I do",
         p: [
-          "I have worked in digital marketing, growth and technology for more than 12 years. Today I lead WE Marketing (Dubai · Riyadh · Damascus) and build MarketPilot, an AI-powered platform for monitoring, analysis and early warning.",
+          "I have worked in digital marketing, growth and technology for 12+ years (2013 – present). Today I lead WE Marketing (Dubai · Riyadh · Damascus) and build MarketPilot, an AI-powered platform for monitoring, analysis and early warning.",
         ],
         ul: [
           "Growth systems: measurement, ad-platform integrations (Meta, Google, TikTok, Snapchat) and CRM connections, so every lead has a known source.",
@@ -87,27 +87,27 @@ export const aboutPage: Record<"en" | "ar", PageCopy> = {
     ],
     faq: [
       {
-        q: "Who is Emad Moustafa?",
-        a: "Managing Director of WE Marketing and founder of MarketPilot, working on growth, automation and MarTech systems in Saudi Arabia and the UAE.",
+        q: "Who is Emad Abdullah Almustafa?",
+        a: "Managing Director – Marketing, WE Marketing and founder of MarketPilot, working on growth, automation and MarTech systems in Saudi Arabia and the UAE.",
       },
       {
-        q: "What is the difference between Emad Moustafa and WE Marketing?",
+        q: "What is the difference between Emad Abdullah Almustafa and WE Marketing?",
         a: "WE Marketing executes campaigns and advertising. Emad designs the growth, automation and MarTech systems that make campaign results measurable.",
       },
     ],
   },
   ar: {
     eyebrow: "نبذة",
-    title: "نبذة عن عماد مصطفى — أنظمة النمو والأتمتة وMarTech",
+    title: "نبذة عن عماد عبدالله المصطفى — أنظمة النمو والأتمتة وMarTech",
     description:
-      "عماد مصطفى هو المدير العام لـ WE Marketing ومؤسس MarketPilot. يصمم أنظمة النمو والأتمتة وتقنيات التسويق للشركات في السعودية والإمارات.",
+      "عماد عبدالله المصطفى هو مدير عام – التسويق، WE Marketing ومؤسس MarketPilot. يصمم أنظمة النمو والأتمتة وتقنيات التسويق للشركات في السعودية والإمارات.",
     answer:
-      "عماد مصطفى هو المدير العام لـ WE Marketing ومؤسس MarketPilot. يصمم أنظمة النمو والأتمتة وتقنيات التسويق التي تربط الإعلانات بنتائج أعمال قابلة للقياس للشركات في السعودية والإمارات.",
+      "عماد عبدالله المصطفى هو مدير عام – التسويق، WE Marketing ومؤسس MarketPilot. يصمم أنظمة النمو والأتمتة وتقنيات التسويق التي تربط الإعلانات بنتائج أعمال قابلة للقياس للشركات في السعودية والإمارات.",
     blocks: [
       {
         h: "ماذا أفعل",
         p: [
-          "أعمل في التسويق الرقمي والنمو والتقنية منذ أكثر من 12 عامًا. أقود اليوم WE Marketing (دبي • الرياض • دمشق) وأبني MarketPilot، منصة مدعومة بالذكاء الاصطناعي للرصد والتحليل والإنذار المبكر.",
+          "أعمل في التسويق الرقمي والنمو والتقنية منذ أكثر من 12 عامًا (2013 – الآن). أقود اليوم WE Marketing (دبي • الرياض • دمشق) وأبني MarketPilot، منصة مدعومة بالذكاء الاصطناعي للرصد والتحليل والإنذار المبكر.",
         ],
         ul: [
           "أنظمة النمو: القياس وربط منصات الإعلان (Meta وGoogle وTikTok وSnapchat) بالـ CRM، ليكون لكل عميل محتمل مصدر معروف.",
@@ -146,11 +146,11 @@ export const aboutPage: Record<"en" | "ar", PageCopy> = {
     ],
     faq: [
       {
-        q: "من هو عماد مصطفى؟",
-        a: "المدير العام لـ WE Marketing ومؤسس MarketPilot، ويعمل على أنظمة النمو والأتمتة وMarTech في السعودية والإمارات.",
+        q: "من هو عماد عبدالله المصطفى؟",
+        a: "مدير عام – التسويق، WE Marketing ومؤسس MarketPilot، ويعمل على أنظمة النمو والأتمتة وMarTech في السعودية والإمارات.",
       },
       {
-        q: "ما الفرق بين عماد مصطفى وWE Marketing؟",
+        q: "ما الفرق بين عماد عبدالله المصطفى وWE Marketing؟",
         a: "تنفّذ WE Marketing الحملات والإعلانات، بينما يصمم عماد أنظمة النمو والأتمتة وMarTech التي تجعل نتائج الحملات قابلة للقياس.",
       },
     ],
@@ -177,7 +177,7 @@ export const howIWorkPage: Record<"en" | "ar", HowCopy> = {
     eyebrow: "How I work",
     title: "How I work — growth systems, not ad management",
     description:
-      "How Emad Moustafa builds growth systems: measurable goals, measurement first, testing, separating clicks from enquiries from customers, and automation.",
+      "How Emad Abdullah Almustafa builds growth systems: measurable goals, measurement first, testing, separating clicks from enquiries from customers, and automation.",
     answer:
       "I build growth systems rather than manage ads. The ad platform is one component; the system is the connection between an ad, an enquiry, a qualified lead and a customer, measured and automated end to end.",
     blocks: [],
@@ -216,7 +216,7 @@ export const howIWorkPage: Record<"en" | "ar", HowCopy> = {
     eyebrow: "منهجيتي",
     title: "منهجيتي — أنظمة نمو وليس إدارة إعلانات",
     description:
-      "كيف يبني عماد مصطفى أنظمة النمو: هدف قابل للقياس، قياس أولاً، اختبار، فصل النقرات عن الاستفسارات عن العملاء، وأتمتة.",
+      "كيف يبني عماد عبدالله المصطفى أنظمة النمو: هدف قابل للقياس، قياس أولاً، اختبار، فصل النقرات عن الاستفسارات عن العملاء، وأتمتة.",
     answer:
       "أبني أنظمة نمو ولا أكتفي بإدارة الإعلانات. منصة الإعلان مكوّن واحد، أما النظام فهو الربط بين الإعلان والاستفسار والعميل المحتمل المؤهل والعميل الفعلي، مقاسًا ومؤتمتًا من البداية إلى النهاية.",
     blocks: [],
@@ -264,9 +264,9 @@ export const agencyPage: Record<"en" | "ar", AgencyCopy> = {
     eyebrow: "WE Marketing",
     title: "WE Marketing — the agency behind the campaigns",
     description:
-      "WE Marketing is the performance marketing agency led by Emad Moustafa, working from Dubai, Riyadh and Damascus for companies in Saudi Arabia and the UAE.",
+      "WE Marketing is the performance marketing agency led by Emad Abdullah Almustafa, working from Dubai, Riyadh and Damascus for companies in Saudi Arabia and the UAE.",
     answer:
-      "WE Marketing runs campaigns and advertising for companies in Saudi Arabia and the UAE, from Dubai, Riyadh and Damascus. Emad Moustafa is Managing Director and designs the growth, automation and MarTech systems those campaigns operate inside.",
+      "WE Marketing runs campaigns and advertising for companies in Saudi Arabia and the UAE, from Dubai, Riyadh and Damascus. Emad Abdullah Almustafa is Managing Director – Marketing, WE Marketing and designs the growth, automation and MarTech systems those campaigns operate inside.",
     blocks: [
       {
         h: "Who does what",
@@ -282,7 +282,7 @@ export const agencyPage: Record<"en" | "ar", AgencyCopy> = {
         ],
       },
     ],
-    tableHeads: ["WE Marketing", "Emad Moustafa"],
+    tableHeads: ["WE Marketing", "Emad Abdullah Almustafa"],
     tableRows: [
       ["Campaign planning and execution", "Growth strategy and system design"],
       ["Media buying and creative testing", "Measurement, CRM and automation architecture"],
@@ -294,9 +294,9 @@ export const agencyPage: Record<"en" | "ar", AgencyCopy> = {
     eyebrow: "WE Marketing",
     title: "WE Marketing — الوكالة التي تنفّذ الحملات",
     description:
-      "WE Marketing وكالة تسويق بالأداء يقودها عماد مصطفى، وتعمل من دبي والرياض ودمشق لخدمة الشركات في السعودية والإمارات.",
+      "WE Marketing وكالة تسويق بالأداء يقودها عماد عبدالله المصطفى، وتعمل من دبي والرياض ودمشق لخدمة الشركات في السعودية والإمارات.",
     answer:
-      "تنفّذ WE Marketing الحملات والإعلانات للشركات في السعودية والإمارات من دبي والرياض ودمشق. عماد مصطفى هو المدير العام، ويصمم أنظمة النمو والأتمتة وMarTech التي تعمل داخلها هذه الحملات.",
+      "تنفّذ WE Marketing الحملات والإعلانات للشركات في السعودية والإمارات من دبي والرياض ودمشق. عماد عبدالله المصطفى هو مدير عام – التسويق، WE Marketing، ويصمم أنظمة النمو والأتمتة وMarTech التي تعمل داخلها هذه الحملات.",
     blocks: [
       {
         h: "من يفعل ماذا",
@@ -312,7 +312,7 @@ export const agencyPage: Record<"en" | "ar", AgencyCopy> = {
         ],
       },
     ],
-    tableHeads: ["WE Marketing", "عماد مصطفى"],
+    tableHeads: ["WE Marketing", "عماد عبدالله المصطفى"],
     tableRows: [
       ["تخطيط الحملات وتنفيذها", "استراتيجية النمو وتصميم النظام"],
       ["شراء الإعلام واختبار المحتوى", "هندسة القياس والـ CRM والأتمتة"],
